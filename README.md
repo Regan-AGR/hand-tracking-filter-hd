@@ -1,6 +1,6 @@
 # Hand Tracking Filter HD — High-FPS Async (6 Gestures)
 
-Aplikasi filter kamera real-time berbasis **Python + OpenCV + MediaPipe Tasks (`HandLandmarker` & `ImageSegmenter`)** dengan arsitektur **Multi-Threaded High-FPS Async**. Pembacaan kamera, pelacakan 21 titik tangan, segmentasi siluet tubuh, dan rendering visual berjalan di thread terpisah sehingga gerakan animasi tetap mulus hingga **120+ FPS**.
+Filter kamera real-time berbasis **Python + OpenCV + MediaPipe Tasks (`HandLandmarker` & `ImageSegmenter`)** dengan arsitektur **Multi-Threaded High-FPS Async**. Pembacaan kamera, pelacakan 21 titik tangan, segmentasi siluet tubuh, dan rendering visual berjalan di thread terpisah sehingga gerakan animasi tetap mulus hingga **120+ FPS**.
 
 ---
 
